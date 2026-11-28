@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="sky" aria-label="Lullock: a slow rotating moon puzzle under a night sky"></canvas>
+    <div id="veil" aria-hidden="true"></div>
+    <section id="title-card" class="overlay">
+      <p class="eyebrow">a slow puzzle for switching off</p>
+      <h1>Lullock</h1>
+      <p class="tagline">Turn the rings. Let the night dim.<br>Breathe. Then sleep.</p>
+      <button id="begin-btn" type="button">begin, slowly</button>
+      <p class="how">Drag a ring to turn it, or use &larr; &rarr;.<br>
+      Settle each glowing shard beneath the crescent.<br>
+      There is no score, no timer, and nothing to lose.</p>
+      <p class="sound-note">Sound is soft, and fades as the night deepens. Headphones help.</p>
+    </section>
+    <section id="breath-card" class="overlay hidden">
+      <p id="breath-word" class="breath-word">breathe in&hellip;</p>
+      <p id="breath-count" class="breath-count">breath one of four</p>
+    </section>
+    <section id="night-card" class="overlay hidden">
+      <p class="eyebrow">the puzzle is settled</p>
+      <h2>good night</h2>
+      <p class="tagline">The rings rest. The sky is dark.<br>Your day is done.</p>
+      <button id="again-btn" type="button">begin again, slowly</button>
+    </section>
+    <p id="hint" class="hint hidden">turn the glowing ring &mdash; drag, or &larr; &rarr;</p>
+    <p id="chapter" class="chapter hidden"></p>
+    <p id="status" class="visually-hidden" aria-live="polite">Lullock is ready.</p>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
